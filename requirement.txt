@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+spacy
+nltk
+wordcloud
+scikit-learn
+seaborn
+xgboost
+shap
